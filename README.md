@@ -1,6 +1,6 @@
 # LT Conserva — Website Oficial
 
-Este repositório abriga o código-fonte do site institucional da **LT Conserva**, uma empresa especializada em limpeza profissional, portaria e serviços para condomínios com atuação em Belo Horizonte e região.
+Este repositório abriga o código-fonte do site institucional da **LT Conserva**, uma empresa especializada em limpeza profissional, portaria e serviços para condomínios com atuação em São Paulo e Belo Horizonte.
 
 🔗 **Acesse o site ao vivo:** [https://ltconserv.pages.dev/](https://ltconserv.pages.dev/)
 
